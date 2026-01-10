@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: 0;
+    
+}
+
+/* shear css */
+.btn{
+    color: white;
+    background-color: #F15B22;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-sizing: 0 4px 4px rgba(0, 0, 0, 0.062);
+}
+
+/* main  */
+body{
+    font-family: "Work Sans", sans-serif;
+}
+
+/* header section */
+header{
+    background: url(images/banner/banner2.png) no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.content{
+    width: 525px;
+    margin-left: auto;
+    padding: 100px 100px 100px 0;
+    text-align: right;
+}
+
+header h1{
+    font-size: 65px;
+}
+header p{
+    font-size: 16px;
+    line-height: 26px;
+    margin: 24px 0 34px;
+}
+
+/* img section */
+#img{
+    background: url(images/gradient2.png), url(images/watch.png) no-repeat;
+}
