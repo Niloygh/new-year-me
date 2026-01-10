@@ -76,12 +76,6 @@ header p{
     margin-bottom: 10px;
 }
 /* img section */
-#img{
-    background: url(images/gradient2.png), url(images/watch.png);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-}
 
 /* plan section */
 #plan .container{
@@ -104,4 +98,24 @@ header p{
 #plan .box-section .box h3{
     font-size: 25px;
     margin: 18px 0 12px;
+}
+
+/* img section */
+#img .container{
+    background: url(images/gradient2.png), url(images/watch.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 1144px;
+    padding: 50px 0 50px 30px;
+    margin: 0 auto;
+}
+#img h1{
+    color: white;
+    width: 459px;
+    margin-bottom: 20px;
+}
+#img .btn{
+    color: #F15B22;
+    background-color: #fff;
 }
